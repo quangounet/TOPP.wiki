@@ -27,7 +27,7 @@ taumax[0] taumax[1] ... taumax[n-1]
 
 The velocity limits are assumed to be symmetrical. It is assumed that there m constraints of the form
 
-> ai sddot + bi sdot^2 + ci <= 0 for 0 <= i <= m-1,
+ai sddot + bi sdot^2 + ci <= 0 for 0 <= i <= m-1,
 
 and that the trajectories has been discretized into T time steps.
 
