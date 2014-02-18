@@ -1,5 +1,22 @@
 # Trajectory string
 
+The trajectory is assumed to be of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. A given chunk i is represented by n polynomials of degree d.
+
+<pre>
+T[0]
+n
+P[0,0,0]     P[0,0,1] ...     P[0,0,d-1]
+...
+P[0,n-1,0]   P[0,n-1,1] ...   P[0,n-1,d-1]
+...
+...
+T[p-1]
+n
+P[p-1,0,0]   P[p-1,0,1] ...   P[p-1,0,d-1]
+...
+P[p-1,n-1,0] P[p-1,n-1,1] ... P[p-1,n-1,d-1]
+</pre>
+
 # Constraints string
 
 The system is assumed to be of dimension n. 
@@ -8,7 +25,8 @@ The system is assumed to be of dimension n.
 
 The acceleration and velocity limits are assumed to be symmetrical.
 
-<pre>discrtimestep
+<pre>
+discrtimestep
 vmax[0] vmax[1] ... vmax[n-1]
 amax[0] amax[1] ... amax[n-1]
 </pre>
@@ -17,7 +35,8 @@ amax[0] amax[1] ... amax[n-1]
 
 The velocity limits are assumed to be symmetrical.
 
-<pre>discrtimestep
+<pre>
+discrtimestep
 vmax[0]   vmax[1]  ...  vmax[n-1]
 taumin[0] taumin[1] ... taumin[n-1]
 taumax[0] taumax[1] ... taumax[n-1]
@@ -31,7 +50,8 @@ ai sddot + bi sdot^2 + ci <= 0 for 0 <= i <= m-1,
 
 and that the trajectories has been discretized into T time steps.
 
-<pre>discrtimestep
+<pre>
+discrtimestep
 vmax[0]  vmax[1] ...  vmax[n-1]
 a[0,0]   a[0,1]  ...  a[0,m-1]
 b[0,0]   b[0,1]  ...  b[0,m-1]
