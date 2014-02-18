@@ -1,10 +1,12 @@
 # Trajectory string
 
-The trajectory is assumed to be of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. Each chunk is given by n polynomials. The j<sup>th</sup> polynomial of i<sup>th</sup> chunk is given by
+Consider a trajectory of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. Each chunk is given by n polynomials. The j<sup>th</sup> polynomial of i<sup>th</sup> chunk is given by
 
 <pre>
-P[i,j,0] + P[i,j,1]*x + ... + P[i,j,d]*x^d
+P[i,j,0] + P[i,j,1]*x + ... + P[i,j,d]*x^d.
 </pre>
+
+The string describing the trajectory is then given by
 
 <pre>
 T[0]
@@ -23,11 +25,11 @@ P[p-1,n-1,0] P[p-1,n-1,1] ... P[p-1,n-1,d]
 
 # Constraints string
 
-The system is assumed to be of dimension n. 
+Consider a system of dimension n. 
 
-## KinematicLimits
+## KinematicLimit
 
-The acceleration and velocity limits are assumed to be symmetrical.
+Here the velocity and acceleration of each dof is limited. The acceleration and velocity limits are assumed to be symmetrical. Then the constraint string is given by:
 
 <pre>
 discrtimestep
@@ -37,7 +39,7 @@ amax[0] amax[1] ... amax[n-1]
 
 ## TorqueLimitsRave
 
-The velocity limits are assumed to be symmetrical.
+Here the velocity and the torque of each dof is limitied. The velocity limits are assumed to be symmetrical. The torque limits are not necessarily symmetrical. Then the constraint string is given by:
 
 <pre>
 discrtimestep
@@ -48,13 +50,13 @@ taumax[0] taumax[1] ... taumax[n-1]
 
 ## QuadraticConstraints
 
-The velocity limits are assumed to be symmetrical. It is assumed that there m constraints of the form
+Here the velocity is symmetrically limited. In addition, there are m constraints of the form
 
 <pre>
-ai sddot + bi sdot^2 + ci <= 0 for 0 <= i <= m-1,
+ai sddot + bi sdot^2 + ci <= 0 for 0 <= i <= m-1.
+</pre>
 
-
-and that the trajectories has been discretized into T time steps.
+Assume furthermore that the trajectories has been discretized into T time steps. Then the constraint string is given by:
 
 <pre>
 discrtimestep
