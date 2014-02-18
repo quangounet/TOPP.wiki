@@ -1,5 +1,5 @@
 Welcome to the TOPP wiki!
 
-[[Quick Examples]]
+[[Quick examples]]
 
-[[Reference Manual]]
+[[Reference manual]]
