@@ -31,7 +31,7 @@ The first line of the constraint string must consist of one float value, discrti
 
 The following lines describe the constraints that the system is subject to.
 
-## KinematicLimit
+## KinematicLimits
 
 Here the velocity and acceleration of each dof is limited. The acceleration and velocity limits are assumed to be symmetrical. Then the constraint string will be given by:
 
