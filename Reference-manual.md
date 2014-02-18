@@ -1,4 +1,13 @@
-*** Constraint string
+# Constraints string
 
-*** Trajectory string
+## KinematicLimits
+
+## QuadraticConstraints
+
+## TorqueLimits
+
+## TorqueLimitsRave
+
+
+# Trajectory string
 
