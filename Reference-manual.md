@@ -1,12 +1,12 @@
 # Trajectory string
 
-Consider a trajectory of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. Each chunk is given by n polynomials. The j<sup>th</sup> polynomial of i<sup>th</sup> chunk is given by:
+Consider a trajectory of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. Each chunk is given by n polynomials. Assume that the j<sup>th</sup> polynomial of i<sup>th</sup> chunk is given by (weak coefficients first):
 
 <pre>
 P[i,j,0] + P[i,j,1]*x + ... + P[i,j,d]*x^d.
 </pre>
 
-The string describing the trajectory is then given by
+Then the string describing the trajectory will be given by:
 
 <pre>
 T[0]
@@ -29,7 +29,7 @@ Consider a system of dimension n.
 
 ## KinematicLimit
 
-Here the velocity and acceleration of each dof is limited. The acceleration and velocity limits are assumed to be symmetrical. Then the constraint string is given by:
+Here the velocity and acceleration of each dof is limited. The acceleration and velocity limits are assumed to be symmetrical. Then the constraint string will be given by:
 
 <pre>
 discrtimestep
@@ -39,7 +39,7 @@ amax[0] amax[1] ... amax[n-1]
 
 ## TorqueLimitsRave
 
-Here the velocity and the torque of each dof is limitied. The velocity limits are assumed to be symmetrical. The torque limits are not necessarily symmetrical. Then the constraint string is given by:
+Here the velocity and the torque of each dof is limitied. The velocity limits are assumed to be symmetrical. The torque limits are not necessarily symmetrical. Then the constraint string will be given by:
 
 <pre>
 discrtimestep
@@ -50,13 +50,13 @@ taumax[0] taumax[1] ... taumax[n-1]
 
 ## QuadraticConstraints
 
-Here the velocity is symmetrically limited. In addition, there are m constraints of the form
+Here the velocity is symmetrically limited. In addition, there are m general constraints of the form
 
 <pre>
 ai sddot + bi sdot^2 + ci  &le; 0 for 0 &le; i &le; m-1.
 </pre>
 
-Assume furthermore that the trajectories has been discretized into T time steps. Then the constraint string is given by:
+Assume furthermore that the trajectories has been discretized into T time steps. Then the constraint string will be given by:
 
 <pre>
 discrtimestep
