@@ -13,7 +13,7 @@ from numpy import *
 trajectorystring = "2 \n 2\n 1 1 0 1\n 0 2 0 -1\n 3\n 2\n 11 13 6 0.1666666666666\n -4 -10 -6 0.5"
 vmax = array([10,10]) # Velocity limits
 amax = array([15,10]) # Acceleration limits
-constraintstring = str(0.005) + "\n";
+constraintstring = str(0.01) + "\n" # Time step for the discretization
 constraintstring += string.join([str(v) for v in vmax]) + "\n"
 constraintstring += string.join([str(a) for a in amax])
 
