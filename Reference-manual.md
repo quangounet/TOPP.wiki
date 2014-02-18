@@ -84,6 +84,8 @@ c[N-1,0] c[N-1,1] ... c[N-1,m-1]
 
 * `passswitchpointnsteps` : number of steps to go through a switch points ; if not set or 0, then will be set to 5 by default
 
+* `maxrep` : number of steps to do time parameterization
+
 
 
 
