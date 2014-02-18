@@ -2,7 +2,7 @@
 
 # Constraints string
 
-The system is assumed to be of dimension _n_. 
+The system is assumed to be of dimension n. 
 
 ## KinematicLimits
 
@@ -25,8 +25,11 @@ taumax[0] taumax[1] ... taumax[n-1]
 
 ## QuadraticConstraints
 
-The velocity limits are assumed to be symmetrical. It is assumed that there _m_ constraints of the form
-ai sddot + bi sdot^2 + ci <= 0 for 0 <= i <= m-1, and that the trajectories has been discretized into _T_ time steps.
+The velocity limits are assumed to be symmetrical. It is assumed that there m constraints of the form
+
+> ai sddot + bi sdot^2 + ci <= 0 for 0 <= i <= m-1,
+
+and that the trajectories has been discretized into T time steps.
 
 <pre>discrtimestep
 vmax[0]  vmax[1] ...  vmax[n-1]
