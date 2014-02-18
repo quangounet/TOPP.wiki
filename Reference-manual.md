@@ -53,7 +53,7 @@ taumax[0] taumax[1] ... taumax[n-1]
 Here the velocity is symmetrically limited. In addition, there are m constraints of the form
 
 <pre>
-ai sddot + bi sdot^2 + ci \<\= 0 for 0 \<\= i \<\= m-1.
+ai sddot + bi sdot^2 + ci  &le; 0 for 0 &le; i &le; m-1.
 </pre>
 
 Assume furthermore that the trajectories has been discretized into T time steps. Then the constraint string is given by:
