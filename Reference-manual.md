@@ -2,7 +2,7 @@
 
 The trajectory is assumed to be of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. A given chunk i is represented by n polynomials. The jth polynomial is given by
 
-P[i,j,0] + P[i,j,1]*x + ... P[i,j,d]*x^d
+P[i,j,0] + P[i,j,1]*x + ... + P[i,j,d]*x^d
 
 <pre>
 T[0]
