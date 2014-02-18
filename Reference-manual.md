@@ -25,7 +25,11 @@ P[p-1,n-1,0] P[p-1,n-1,1] ... P[p-1,n-1,d]
 
 # Constraints string
 
-Consider a system of dimension n. The first line of the constraint string must consist of one float value, discrtimestep, which represents the time step to discretize the system dynamics and compute the Maximum Velocity Curves. The following lines describe the constraints that the system is subject to.
+Consider a system of dimension n. 
+
+The first line of the constraint string must consist of one float value, discrtimestep, which is the time step to discretize the system dynamics and compute the Maximum Velocity Curves. 
+
+The following lines describe the constraints that the system is subject to.
 
 ## KinematicLimit
 
