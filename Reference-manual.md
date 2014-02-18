@@ -1,8 +1,10 @@
 # Trajectory string
 
-The trajectory is assumed to be of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. A given chunk i is represented by n polynomials. The jth polynomial is given by
+The trajectory is assumed to be of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. Each chunk is given by n polynomials. The j<sup>th</sup> polynomial of i<sup>th</sup> chunk is given by
 
+<pre>
 P[i,j,0] + P[i,j,1]*x + ... + P[i,j,d]*x^d
+</pre>
 
 <pre>
 T[0]
@@ -48,7 +50,9 @@ taumax[0] taumax[1] ... taumax[n-1]
 
 The velocity limits are assumed to be symmetrical. It is assumed that there m constraints of the form
 
+<pre>
 ai sddot + bi sdot^2 + ci <= 0 for 0 <= i <= m-1,
+
 
 and that the trajectories has been discretized into T time steps.
 
