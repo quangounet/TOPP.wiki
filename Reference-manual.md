@@ -1,20 +1,22 @@
 # Trajectory string
 
-The trajectory is assumed to be of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. A given chunk i is represented by n polynomials of degree d.
+The trajectory is assumed to be of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. A given chunk i is represented by n polynomials. The jth polynomial is given by
+
+P[i,j,0] + P[i,j,1]*x + ... P[i,j,d]*x^d
 
 <pre>
 T[0]
 n
-P[0,0,0]     P[0,0,1] ...     P[0,0,d-1]
+P[0,0,0]     P[0,0,1] ...     P[0,0,d]
 ...
-P[0,n-1,0]   P[0,n-1,1] ...   P[0,n-1,d-1]
+P[0,n-1,0]   P[0,n-1,1] ...   P[0,n-1,d]
 ...
 ...
 T[p-1]
 n
-P[p-1,0,0]   P[p-1,0,1] ...   P[p-1,0,d-1]
+P[p-1,0,0]   P[p-1,0,1] ...   P[p-1,0,d]
 ...
-P[p-1,n-1,0] P[p-1,n-1,1] ... P[p-1,n-1,d-1]
+P[p-1,n-1,0] P[p-1,n-1,1] ... P[p-1,n-1,d]
 </pre>
 
 # Constraints string
