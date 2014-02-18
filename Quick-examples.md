@@ -1,4 +1,6 @@
-# KinematicLimits
+# Kinematic limits
+
+TOPP with velocity and acceleration limits.
 
 <pre>
 import TOPPbindings
@@ -33,3 +35,8 @@ traj0 = TOPPpy.PiecewisePolynomialTrajectory.FromString(trajectorystring)
 dtplot = 0.01
 TOPPpy.PlotKinematics(traj0,traj1,dtplot,vmax,amax)
 </pre>
+
+# Torque limits
+
+TOPP with velocity and torque limits (requires OpenRAVE).
+
