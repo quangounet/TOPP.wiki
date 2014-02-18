@@ -82,9 +82,9 @@ c[N-1,0] c[N-1,1] ... c[N-1,m-1]
 
 * `reparamtimestep` : time step for reparameterizing the trajectory ; if not set or 0, then will be automatically determined
 
-* `passswitchpointnsteps` : number of steps to go through a switch points ; if not set or 0, then will be set to 5 by default
+* `passswitchpointnsteps` : number of steps to go through a switch points ; set to 5 by default
 
-* `extrarep` : number of extra repetitions to do time parameterization ; set to 0 by default
+* `extrareps` : number of extra repetitions to do time parameterization ; set to 0 by default
 
 
 
