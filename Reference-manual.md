@@ -20,7 +20,8 @@ The velocity limits are assumed to be symmetrical.
 <pre>discrtimestep
 vmax[0]   vmax[1]  ...  vmax[n-1]
 taumin[0] taumin[1] ... taumin[n-1]
-taumax[0] taumax[1] ... taumax[n-1]</pre>
+taumax[0] taumax[1] ... taumax[n-1]
+</pre>
 
 ## QuadraticConstraints
 
