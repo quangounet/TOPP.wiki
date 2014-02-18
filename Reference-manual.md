@@ -23,7 +23,7 @@ P[p-1,0,0]   P[p-1,0,1] ...   P[p-1,0,d]
 P[p-1,n-1,0] P[p-1,n-1,1] ... P[p-1,n-1,d]
 </pre>
 
-# Constraints string
+# Constraint string
 
 Consider a system of dimension n. 
 
