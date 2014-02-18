@@ -1,6 +1,6 @@
 # Trajectory string
 
-Consider a trajectory of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. Each chunk is given by n polynomials. The j<sup>th</sup> polynomial of i<sup>th</sup> chunk is given by
+Consider a trajectory of dimension n and composed of p chunks, of durations T[0],...,T[p-1]. Each chunk is given by n polynomials. The j<sup>th</sup> polynomial of i<sup>th</sup> chunk is given by:
 
 <pre>
 P[i,j,0] + P[i,j,1]*x + ... + P[i,j,d]*x^d.
