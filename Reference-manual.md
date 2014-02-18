@@ -60,7 +60,7 @@ Assume furthermore that the trajectories has been discretized into T time steps.
 
 <pre>
 discrtimestep
-vmax[0]  vmax[1] ...  vmax[n-1]
+vmax[0] vmax[1]... vmax[n-1]
 a[0,0]   a[0,1]  ...  a[0,m-1]
 b[0,0]   b[0,1]  ...  b[0,m-1]
 c[0,0]   c[0,1]  ...  c[0,m-1]
