@@ -76,4 +76,14 @@ b[N-1,0] b[N-1,1] ... b[N-1,m-1]
 c[N-1,0] c[N-1,1] ... c[N-1,m-1]
 </pre>
 
+# Tuning parameters
+
+* `integrationtimestep` : time step for integrating the profiles ; if not set or 0, then will be automatically determined
+
+* `reparamtimestep` : time step for reparameterizing the trajectory ; if not set or 0, then will be automatically determined
+
+* `passswitchpointnsteps` : number of steps to go through a switch points ; if not set or 0, then will be set to 5 by default
+
+
+
 
