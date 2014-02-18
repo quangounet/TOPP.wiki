@@ -1,4 +1,4 @@
-=== Constraint string ===
+*** Constraint string
 
-=== Trajectory string ===
+*** Trajectory string
 
