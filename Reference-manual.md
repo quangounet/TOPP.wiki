@@ -41,17 +41,6 @@ vmax[0] vmax[1] ... vmax[n-1]
 amax[0] amax[1] ... amax[n-1]
 </pre>
 
-## TorqueLimitsRave
-
-Here the velocity and the torque of each dof is limitied. The velocity limits are assumed to be symmetrical. The torque limits are not necessarily symmetrical. Then the constraint string will be given by:
-
-<pre>
-discrtimestep
-vmax[0]   vmax[1]  ...  vmax[n-1]
-taumin[0] taumin[1] ... taumin[n-1]
-taumax[0] taumax[1] ... taumax[n-1]
-</pre>
-
 ## QuadraticConstraints
 
 Here the velocity is symmetrically limited. In addition, there are m general constraints of the form
