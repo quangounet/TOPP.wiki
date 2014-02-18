@@ -60,7 +60,7 @@ Here the velocity is symmetrically limited. In addition, there are m general con
 ai sddot + bi sdot^2 + ci  &le; 0 for 0 &le; i &le; m-1.
 </pre>
 
-Assume furthermore that the trajectories has been discretized into N time steps (NB: the program will check that discrtimestep*(N-1) = trajectoryduration for consistency).
+Assume furthermore that the trajectories has been discretized into N time steps (NB: an error will be returned if discrtimestep*(N-1) &ne; trajectoryduration).
 
 Then the constraint string will be given by:
 
