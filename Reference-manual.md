@@ -1,13 +1,18 @@
+# Trajectory string
+
 # Constraints string
 
 ## KinematicLimits
 
-## QuadraticConstraints
-
-## TorqueLimits
+discrtimestep
+amax0 amax1 ... amaxn
+vmax0 vmax1 ... vmaxn
 
 ## TorqueLimitsRave
 
+## QuadraticConstraints
 
-# Trajectory string
+
+
+
 
