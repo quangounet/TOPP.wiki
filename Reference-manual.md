@@ -31,7 +31,7 @@ The first line of the constraint string must consist of one float value, discrti
 
 The following lines describe the constraints that the system is subject to.
 
-## KinematicLimits
+## Kinematic limits
 
 Here the velocity and acceleration of each dof is limited. The acceleration and velocity limits are assumed to be symmetrical. Then the constraint string will be given by:
 
@@ -39,6 +39,17 @@ Here the velocity and acceleration of each dof is limited. The acceleration and 
 discrtimestep
 vmax[0] vmax[1] ... vmax[n-1]
 amax[0] amax[1] ... amax[n-1]
+</pre>
+
+## Torque limits
+
+Here the velocity and torque of each dof is limited. The velocity limits are assumed to be symmetrical. Then the constraint string will be given by:
+
+<pre>
+discrtimestep
+vmax[0]   vmax[1]  ...  vmax[n-1]
+taumin[0] taumin[1] ... taumin[n-1]
+taumax[0] taumax[1] ... taumax[n-1]
 </pre>
 
 ## QuadraticConstraints
