@@ -1,4 +1,4 @@
-Run ipython in the folder where you have compiled TOPP and copy-paste the code below to test TOPP.
+Run ipython in the folder where you have compiled TOPP and copy-paste the code below into the ipython command line.
 
 # Kinematic limits
 
