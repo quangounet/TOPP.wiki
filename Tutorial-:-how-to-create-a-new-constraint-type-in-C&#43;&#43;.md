@@ -1,1 +1,1 @@
-While the Quadratic Constraints type is versatile, sometimes you want to create a new constraint type in C++ for efficiency reasons.
+While the Quadratic Constraints type is versatile, sometimes one may want to create a new constraint type in C++ for efficiency reasons.
