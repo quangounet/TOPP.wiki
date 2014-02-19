@@ -4,6 +4,6 @@ Welcome to the TOPP wiki!
 
 [[Quick examples]]
 
-[[Tutorial : how to create a new constraint type in C&#43;&#43;]]
+[[Tutorial : how to create a new constraint type in Cpp]]
 
 [[Reference manual]]
