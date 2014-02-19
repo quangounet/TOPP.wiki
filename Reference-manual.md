@@ -52,7 +52,7 @@ taumin[0] taumin[1] ... taumin[n-1]
 taumax[0] taumax[1] ... taumax[n-1]
 </pre>
 
-## QuadraticConstraints
+## General quadratic constraints
 
 Here the velocity is symmetrically limited. In addition, there are m general constraints of the form
 
