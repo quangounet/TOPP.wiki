@@ -1,0 +1,1 @@
+While the Quadratic Constraints type is versatile, some times you want to create a new constraint type in C++ for efficiency reasons.
