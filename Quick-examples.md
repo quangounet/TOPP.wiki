@@ -57,6 +57,8 @@ print "Trajectory duration before TOPP: ", traj0.duration
 print "Trajectory duration after TOPP: ", traj1.duration
 </pre>
 
+![Acceleration](https://raw.github.com/quangounet/TOPP/master/tests/fig/kinematic_acc.png)
+
 # Torque limits
 
 TOPP with velocity and torque limits (requires OpenRAVE).
