@@ -145,6 +145,11 @@ if(ret == 1):
     TOPPopenravepy.Execute(robot,traj1)
 </pre>
 
+![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_mvc.png)
+![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_val.png)
+![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_vel.png)
+![Torques](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_torque.png)
+
 # General quadratic constraints
 
 TOPP with general quadratic constraints (requires OpenRAVE).
@@ -227,3 +232,8 @@ else:
 if(ret == 1):
     TOPPopenravepy.Execute(robot,traj1)
 </pre>
+
+![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/general_mvc.png)
+![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/general_val.png)
+![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/general_vel.png)
+![Torques](https://raw.github.com/quangounet/TOPP/master/tests/fig/general_torque.png)
