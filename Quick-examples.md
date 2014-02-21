@@ -4,7 +4,7 @@ Run ipython in the folder where you have compiled TOPP and copy-paste the code b
 
 TOPP with velocity and acceleration limits.
 
-<pre>
+```python
 import string
 from pylab import *
 from numpy import *
@@ -55,7 +55,7 @@ dtplot = 0.01
 TOPPpy.PlotKinematics(traj0,traj1,dtplot,vmax,amax)
 print "Trajectory duration before TOPP: ", traj0.duration
 print "Trajectory duration after TOPP: ", traj1.duration
-</pre>
+```
 
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/kinematic_mvc.png)
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/kinematic_val.png)
@@ -66,7 +66,7 @@ print "Trajectory duration after TOPP: ", traj1.duration
 
 TOPP with velocity and torque limits (requires OpenRAVE).
 
-<pre>
+```python
 import string
 from pylab import *
 from numpy import *
@@ -143,7 +143,7 @@ else:
 # Execute trajectory
 if(ret == 1):
     TOPPopenravepy.Execute(robot,traj1)
-</pre>
+```
 
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_mvc.png)
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_val.png)
@@ -154,7 +154,7 @@ if(ret == 1):
 
 TOPP with general quadratic constraints (requires OpenRAVE).
 
-<pre>
+```python
 import string
 from pylab import *
 from numpy import *
@@ -231,7 +231,7 @@ else:
 # Execute trajectory
 if(ret == 1):
     TOPPopenravepy.Execute(robot,traj1)
-</pre>
+```
 
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/general_mvc.png)
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/general_val.png)
