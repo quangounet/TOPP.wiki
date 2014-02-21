@@ -243,7 +243,7 @@ if(ret == 1):
 1. Plan a trajectory with OpenRAVE Bi-RRT planner and constraintparabolic smoothing
 2. Reparameterize with velocity and torque limits using TOPP
 
-<pre>
+```python
 import string
 from pylab import *
 from numpy import *
@@ -320,11 +320,4 @@ if(ret == 1):
     spec = ravetraj0.GetConfigurationSpecification()
     ravetraj1 = TOPPopenravepy.ToRaveTraj(robot,spec,topptraj1)
     robot.GetController().SetPath(ravetraj1)
-</pre>
-
-
-```python
-def toto():
-    print 'caca'
-
 ```
