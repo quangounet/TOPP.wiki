@@ -1,6 +1,6 @@
 # Table of contents
 
-Run ipython in the folder where you have compiled TOPP and copy-paste the code below into the ipython command line.
+Run ipython in the folder where you have compiled TOPP and copy-paste the codes below into the ipython command line.
 
 * [Kinematic limits](#wiki-kinematic-limits)
 * [Torque limits](#wiki-torque-limits)
