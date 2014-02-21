@@ -238,7 +238,15 @@ if(ret == 1):
 ![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/general_vel.png)
 ![Torques](https://raw.github.com/quangounet/TOPP/master/tests/fig/general_torque.png)
 
-# Complete example with OpenRAVE planning
+# Complete example with OpenRAVE Bi-RRT
+
+1. Plan a trajectory with OpenRAVE Bi-RRT planner and constraintparabolic smoothing
+2. Reparameterize with velocity and torque limits using TOPP
+
+```python
+Bla
+```
+
 
 <pre>
 import string
