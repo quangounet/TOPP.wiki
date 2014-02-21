@@ -241,7 +241,7 @@ if(ret == 1):
 # Complete example with OpenRAVE Bi-RRT
 
 1. Plan a trajectory with OpenRAVE Bi-RRT planner and constraintparabolic smoothing
-2. Reparameterize with velocity and torque limits using TOPP
+2. Reparameterize with TOPP under velocity and torque limits
 
 ```python
 import string
