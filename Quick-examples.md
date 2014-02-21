@@ -1,11 +1,11 @@
-Table of contents
+# Table of contents
+
+Run ipython in the folder where you have compiled TOPP and copy-paste the code below into the ipython command line.
 
 * [Kinematic limits](#wiki-kinematic-limits)
 * [Torque limits](#wiki-torque-limits)
 * [General quadratic constraints](#wiki-general-quadratic-constraints)
 * [Complete example with OpenRAVE planner](#wiki-complete-example-with-openrave-bi-rrt)
-
-Run ipython in the folder where you have compiled TOPP and copy-paste the code below into the ipython command line.
 
 # Kinematic limits
 
