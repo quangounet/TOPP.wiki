@@ -159,7 +159,7 @@ if(ret == 1):
 
 # General quadratic constraints
 
-TOPP with general quadratic constraints (requires OpenRAVE).
+TOPP with general quadratic constraints (requires OpenRAVE). See our paper [« A general, fast, and robust implementation of the time-optimal path parameterization algorithm »](http://arxiv.org/abs/1312.6533) for details about quadratic constraints.
 
 ```python
 import string
