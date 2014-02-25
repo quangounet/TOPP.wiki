@@ -54,9 +54,7 @@ taumax[0] taumax[1] ... taumax[n-1]
 
 ## General quadratic constraints
 
-See our paper [« A general, fast, and robust implementation of the time-optimal path parameterization algorithm »](http://arxiv.org/abs/1312.6533) for details about quadratic constraints.
-
-Here the velocity is symmetrically limited. In addition, there are m general constraints of the form
+Here the velocity is symmetrically limited. In addition, there are m general constraints of the form (see our paper [« A general, fast, and robust implementation of the time-optimal path parameterization algorithm »](http://arxiv.org/abs/1312.6533) for details about quadratic constraints)
 
 <pre>
 ai sddot + bi sdot^2 + ci  &le; 0 for 0 &le; i &le; m-1.
