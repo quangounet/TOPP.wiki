@@ -1,6 +1,6 @@
 # Table of contents
 
-Run ipython in the folder where you have compiled TOPP and copy-paste the codes below into the ipython command line.
+Run ipython and copy-paste the codes below into the ipython command line.
 
 * [Kinematic limits](#wiki-kinematic-limits)
 * [Torque limits](#wiki-torque-limits)
@@ -71,7 +71,7 @@ print "Trajectory duration after TOPP: ", traj1.duration
 
 # Torque limits
 
-TOPP with velocity and torque limits (requires OpenRAVE).
+TOPP with velocity and torque limits (requires OpenRAVE). Change the path to the file "twodof.robot.xml" if necessary (it is not included in the OpenRAVE distribution and can be found in TOPP/robots/).
 
 ```python
 import string
