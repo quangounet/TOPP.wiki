@@ -15,8 +15,8 @@ TOPP with velocity and acceleration limits.
 import string
 from pylab import *
 from numpy import *
-import TOPPbindings
-import TOPPpy
+from TOPP import TOPPbindings
+from TOPP import TOPPpy
 
 # Trajectory
 ndof = 5
@@ -78,9 +78,9 @@ import string
 from pylab import *
 from numpy import *
 from openravepy import *
-import TOPPbindings
-import TOPPpy
-import TOPPopenravepy
+from TOPP import TOPPbindings
+from TOPP import TOPPpy
+from TOPP import TOPPopenravepy
 
 # Robot (OpenRAVE)
 env = Environment()
@@ -166,9 +166,9 @@ import string
 from pylab import *
 from numpy import *
 from openravepy import *
-import TOPPbindings
-import TOPPpy
-import TOPPopenravepy
+from TOPP import TOPPbindings
+from TOPP import TOPPpy
+from TOPP import TOPPopenravepy
 
 # Robot (OpenRAVE)
 env = Environment()
@@ -255,9 +255,9 @@ import string
 from pylab import *
 from numpy import *
 from openravepy import *
-import TOPPbindings
-import TOPPpy
-import TOPPopenravepy
+from TOPP import TOPPbindings
+from TOPP import TOPPpy
+from TOPP import TOPPopenravepy
 
 # Robot
 env = Environment()
