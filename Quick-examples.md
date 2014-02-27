@@ -71,7 +71,7 @@ print "Trajectory duration after TOPP: ", traj1.duration
 
 # Torque limits
 
-TOPP with velocity and torque limits (requires OpenRAVE). Change the path to the file "twodof.robot.xml" if necessary (it is not included in the OpenRAVE distribution and can be found in TOPP/robots/).
+TOPP with velocity and torque limits (requires OpenRAVE). Change the path of the file "twodof.robot.xml" if necessary (it is not included in the OpenRAVE distribution and can be found in TOPP/robots/).
 
 ```python
 import string
