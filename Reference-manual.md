@@ -82,7 +82,18 @@ To do
 
 ## Friction limits (unstable)
 
-To do
+Here the velocity limits are assumed to be symmetrical. Suppose there are M bottles. The ZMP of each bottle, which depends on its height, must be limited in its supporting area. Let the bottle[i] has dimension of 2bottlex[i] x 2bottley[i] x 2bottleh[i]. As for the simplified version of friction constraint, the friction force must be in the friction pyramid given by the friction coefficient mu. Then the constraint string will be given by:
+
+<pre>
+discrtimestep
+vmax[0] vmax[1] ... vmax[n-1]
+M
+bottlex[0]     bottley[0]     bottleh[0]
+bottlex[1]     bottley[1]     bottleh[1]
+...
+bottlex[M-1]   bottley[M-1]   bottleh[M-1]
+mu
+</pre>
 
 # Tuning parameters
 
