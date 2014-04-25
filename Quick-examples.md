@@ -336,7 +336,7 @@ if(ret == 1):
     ravetraj1 = TOPPopenravepy.ToRaveTraj(robot,spec,topptraj1)
     robot.GetController().SetPath(ravetraj1)
 ```
-<p align="center"> ![Screenshot of the environment](https://raw.github.com/quangounet/TOPP/master/tests/fig/birrt_screen.jpg) </p>
+<p align="center"><img src="Screenshot of the environment](https://raw.github.com/quangounet/TOPP/master/tests/fig/birrt_screen.jpg"/></p>
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/birrt_mvc.png)
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/birrt_val.png)
 ![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/birrt_vel.png)
