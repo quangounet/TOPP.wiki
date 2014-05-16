@@ -89,7 +89,7 @@ print "Trajectory duration after TOPP: ", traj1.duration
 
 # Torque limits
 
-TOPP with velocity and torque limits (requires OpenRAVE). Use a model of the 7-DOF Barrett WAM. Set `uselegacy` to `True` to use the legacy (and faster) `KinematicConstraints` and to `False` to use the more general `QuadraticConstraints`.
+TOPP with velocity and torque limits (requires OpenRAVE). Use a model of the 7-DOF Barrett WAM. Set `uselegacy` to `True` to use the legacy (and faster) `TorqueConstraints` and to `False` to use the more general `QuadraticConstraints`.
 
 ```python
 import string,time
