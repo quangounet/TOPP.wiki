@@ -4,7 +4,6 @@ Run ipython and copy-paste the codes below into the ipython command line.
 
 * [Kinematic limits](#wiki-kinematic-limits)
 * [Torque limits](#wiki-torque-limits)
-* [General quadratic constraints](#wiki-general-quadratic-constraints)
 * [Complete example with OpenRAVE planner](#wiki-complete-example-with-openrave-bi-rrt)
 
 # Kinematic limits
@@ -90,7 +89,7 @@ print "Trajectory duration after TOPP: ", traj1.duration
 
 # Torque limits
 
-TOPP with velocity and torque limits (requires OpenRAVE). Set `uselegacy` to `True` to use the legacy (and faster) `KinematicConstraints` and to `False` to use the more general `QuadraticConstraints`.
+TOPP with velocity and torque limits (requires OpenRAVE). Use a model of the 7-DOF Barrett WAM. Set `uselegacy` to `True` to use the legacy (and faster) `KinematicConstraints` and to `False` to use the more general `QuadraticConstraints`.
 
 ```python
 import string,time
@@ -192,7 +191,7 @@ else:
 if(ret == 1):
     TOPPopenravepy.Execute(robot,traj1)
 ```
-
+<p align="center"><img src="https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_screen.jpg"/></p>
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_mvc.png)
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_val.png)
 ![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_vel.png)
