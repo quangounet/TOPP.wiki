@@ -9,7 +9,7 @@ Run ipython and copy-paste the codes below into the ipython command line.
 
 # Kinematic limits
 
-TOPP with velocity and acceleration limits. Set `uselegacy'
+TOPP with velocity and acceleration limits. Set `uselegacy` to `True` to use the legacy (and faster) `KinematicConstraints` and to `False` to use the more general `QuadraticConstraints`.
 
 ```
 ```
