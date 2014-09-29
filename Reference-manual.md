@@ -76,9 +76,9 @@ b[N-1,0] b[N-1,1] ... b[N-1,m-1]
 c[N-1,0] c[N-1,1] ... c[N-1,m-1]
 </pre>
 
-## ZMP and Torque limits (unstable)
+## Polygon constraints
 
-To do
+To do. See also the paper http://www.ntu.edu.sg/home/cuong/docs/overactuated.pdf
 
 ## Friction limits (unstable)
 
