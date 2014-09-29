@@ -4,6 +4,7 @@ Run ipython and copy-paste the codes below into the ipython command line.
 
 * [Kinematic limits](#wiki-kinematic-limits)
 * [Torque limits](#wiki-torque-limits)
+* [Bimanual manipulation (redundant actuation)](#wiki-torque-limits)
 
 # Kinematic limits
 
@@ -196,7 +197,7 @@ if(ret == 1):
 ![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_vel.png)
 ![Torques](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_torque.png)
 
-# Bimanual manipulation (redundantly actuated robot)
+# Bimanual manipulation (redundant actuation)
 
 TOPP with velocity and torque limits (requires OpenRAVE) for a redundantly actuated robot. Uses the class `PolygonConstraints`. Cf. http://www.ntu.edu.sg/home/cuong/docs/overactuated.pdf
 
