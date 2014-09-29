@@ -195,3 +195,16 @@ if(ret == 1):
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_val.png)
 ![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_vel.png)
 ![Torques](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_torque.png)
+
+# Bimanual manipulation (redundantly actuated robot)
+
+TOPP with velocity and torque limits (requires OpenRAVE) for a redundantly actuated robot. Uses the class `PolygonConstraints`. Cf. http://www.ntu.edu.sg/home/cuong/docs/overactuated.pdf
+
+```python
+```
+<p align="center"><img src="https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_screen.jpg"/></p>
+![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_mvc.png)
+![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_val.png)
+![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_vel.png)
+![Torques](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_torque.png)
+
