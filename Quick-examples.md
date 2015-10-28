@@ -3,6 +3,7 @@
 Run ipython and copy-paste the codes below into the ipython command line.
 
 * [Kinematic limits](#wiki-kinematic-limits)
+* [TOPP for SO(3) trajectory](#wiki-TOPP-for-SO(3)-trajectory)
 * [Torque limits](#wiki-torque-limits)
 * [Bimanual manipulation (redundant actuation)](#bimanual-manipulation-redundant-actuation)
 
@@ -89,7 +90,7 @@ print "Trajectory duration after TOPP: ", traj1.duration
 
 # TOPP for SO(3) trajectory
 
-TOPP with angular velocity and acceleration limits on a SO(3) trajectory. Note that, when Inertia is an Identity matrix, accelerations and torques are the same. For computing TOPP with torque bounds, input the inertia matrix.
+TOPP on a SO(3) trajectory with angular velocity and acceleration limits. Note that, when Inertia is an Identity matrix, accelerations and torques are the same. For computing TOPP with torque bounds, input the inertia matrix.
 
 ```python
 from numpy import *
@@ -169,7 +170,7 @@ TOPPpy.PlotKinematics(traj,traj1,dtplot,vmax,accelmax)
 raw_input()
 ```
 ![MVC](https://raw.github.com/quangounet/TOPP/huyunstable/tests/fig/so3_mvc.png)
-![Values](https://raw.github.com/quangounet/TOPP/huyunstable/tests/fig/so3_al.png)
+![Values](https://raw.github.com/quangounet/TOPP/huyunstable/tests/fig/so3_val.png)
 ![Velocities](https://raw.github.com/quangounet/TOPP/huyunstable/tests/fig/so3_vel.png)
 ![Accelerations](https://raw.github.com/quangounet/TOPP/huyunstable/tests/fig/so3_acc.png)
 
