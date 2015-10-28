@@ -3,7 +3,7 @@
 Run ipython and copy-paste the codes below into the ipython command line.
 
 * [Kinematic limits](#wiki-kinematic-limits)
-* [TOPP for SO(3) trajectory](#wiki-TOPP-for-SO(3)-trajectory)
+* [Kinematic limits for trajectories in SO(3)]
 * [Torque limits](#wiki-torque-limits)
 * [Bimanual manipulation (redundant actuation)](#bimanual-manipulation-redundant-actuation)
 
@@ -88,13 +88,12 @@ print "Trajectory duration after TOPP: ", traj1.duration
 ![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/kinematic_vel.png)
 ![Accelerations](https://raw.github.com/quangounet/TOPP/master/tests/fig/kinematic_acc.png)
 
-# TOPP for SO(3) trajectory
+# Kinematic limits for trajectories in SO(3)
 
-TOPP on a SO(3) trajectory with angular velocity and acceleration limits. Note that, when Inertia is an Identity matrix, accelerations and torques are the same. For computing TOPP with torque bounds, input the inertia matrix.
+TOPP on a SO(3) trajectory with angular velocity and acceleration limits. Note that, when "Inertia" is the identity matrix, "torques" are the same as angular accelerations.
 
 ```python
 from numpy import *
-
 import TOPP
 from TOPP import TOPPpy
 from TOPP import TOPPbindings
