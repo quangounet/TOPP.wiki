@@ -3,7 +3,7 @@
 Run ipython and copy-paste the codes below into the ipython command line.
 
 * [Kinematic limits](#wiki-kinematic-limits)
-* [Kinematic limits for trajectories in SO(3)]
+* [Kinematic limits for trajectories in SO(3)](#kinematic-limits-for-trajectories-in-so3)
 * [Torque limits](#wiki-torque-limits)
 * [Bimanual manipulation (redundant actuation)](#bimanual-manipulation-redundant-actuation)
 
