@@ -18,31 +18,19 @@ from numpy import *
 from TOPP import TOPPbindings
 from TOPP import TOPPpy
 from TOPP import Trajectory
+from TOPP import Utilities
 
-# Trajectory
-ndof = 5
-trajectorystring = """1.0
-5
--0.495010 1.748820 -2.857899 1.965396
-0.008319 0.004494 1.357524 -1.289918
--0.354081 1.801074 -1.820616 0.560944
-0.221734 -1.320792 3.297177 -2.669786
--0.137741 0.105246 0.118968 -0.051712
-1.0
-5
-0.361307 1.929207 -4.349490 2.275776
-0.080419 -1.150212 2.511645 -1.835906
-0.187321 -0.157326 -0.355785 0.111770
--0.471667 -2.735793 7.490559 -4.501124
-0.034761 0.188049 -1.298730 1.553443"""
-traj0 = Trajectory.PiecewisePolynomialTrajectory.FromString(trajectorystring)
+# A two-dof path going through 5 viapoints (0,1) - (1,1) - (5,1) - (3,2) - (5,4)
+path = array([[0,1,5,3,5],[1,1,1,2,4]])
+traj0 = Utilities.InterpolateViapoints(path) # Interpolate using splines
 
 # Constraints
-vmax = 2*ones(ndof)  # Velocity limits
-amax = 10*ones(ndof) # Acceleration limits
+vmax = 2*ones(traj0.dimension)  # Velocity limits
+amax = 10*ones(traj0.dimension) # Acceleration limits
 
 # Set up the TOPP instance
-discrtimestep = 0.001
+trajectorystring = str(traj0)
+discrtimestep = 0.005
 uselegacy = True
 t0 = time.time()
 if uselegacy: #Using the legacy KinematicLimits (a bit faster but not fully supported)
