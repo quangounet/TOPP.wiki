@@ -2,7 +2,8 @@
 
 Run ipython and copy-paste the codes below into the ipython command line.
 
-* [Kinematic limits](#wiki-kinematic-limits)
+* [Kinematic limits (initial trajectory specified by via-points)](#kinematic-limits-initial-trajectory-specified-by-via-points)
+* [Kinematic limits (initial trajectory specified by trajectorystring)] (#kinematic-limits-initial-trajectory-specified-by-trajectorystring)
 * [Kinematic limits for trajectories in SO(3)](#kinematic-limits-for-trajectories-in-so3)
 * [Torque limits](#wiki-torque-limits)
 * [Bimanual manipulation (redundant actuation)](#bimanual-manipulation-redundant-actuation)
@@ -70,7 +71,7 @@ TOPPpy.PlotKinematics(traj0,traj1,dtplot,vmax,amax)
 print "Trajectory duration before TOPP: ", traj0.duration
 print "Trajectory duration after TOPP: ", traj1.duration
 ```
-# Kinematic limits (initial trajectory specified by a string)
+# Kinematic limits (initial trajectory specified by trajectorystring)
 
 ```python
 import string, time
