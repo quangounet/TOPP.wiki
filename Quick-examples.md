@@ -7,7 +7,7 @@ Run ipython and copy-paste the codes below into the ipython command line.
 * [Torque limits](#wiki-torque-limits)
 * [Bimanual manipulation (redundant actuation)](#bimanual-manipulation-redundant-actuation)
 
-# Kinematic limits
+# Kinematic limits (initial trajectory specified by via-points)
 
 TOPP with velocity and acceleration limits. Set `uselegacy` to `True` to use the legacy (and faster) `KinematicConstraints` and to `False` to use the more general `QuadraticConstraints`.
 
@@ -70,7 +70,7 @@ TOPPpy.PlotKinematics(traj0,traj1,dtplot,vmax,amax)
 print "Trajectory duration before TOPP: ", traj0.duration
 print "Trajectory duration after TOPP: ", traj1.duration
 ```
-# Kinematic limits (without interpolation)
+# Kinematic limits (initial trajectory specified by a string)
 
 ```python
 import string, time
