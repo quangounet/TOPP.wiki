@@ -73,7 +73,7 @@ print "Trajectory duration after TOPP: ", traj1.duration
 ```
 # Kinematic limits (initial trajectory specified by trajectorystring)
 
-```python
+``` python
 import string, time
 from pylab import *
 from numpy import *
