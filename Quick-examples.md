@@ -338,6 +338,7 @@ if(ret == 1):
     TOPPopenravepy.Execute(robot,traj1)
 ```
 <p align="center"><img src="https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_screen.jpg"/></p>
+
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_mvc.png)
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_val.png)
 ![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_vel.png)
@@ -511,7 +512,6 @@ if(ret == 1):
 ```
 <p align="center"><img src="https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_screen.jpg"/></p>
 
-![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_mvc.png)
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_mvc.png)
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_val.png)
 ![Velocities](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_vel.png)
