@@ -510,6 +510,7 @@ if(ret == 1):
     Bimanual.PlotTorques(robot,trajtotal,trajtotal2,dt)
 ```
 <p align="center"><img src="https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_screen.jpg"/></p>
+
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/torque_mvc.png)
 ![MVC](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_mvc.png)
 ![Values](https://raw.github.com/quangounet/TOPP/master/tests/fig/overactuated_val.png)
